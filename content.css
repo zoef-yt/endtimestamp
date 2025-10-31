@@ -1,0 +1,93 @@
+/* Base styles */
+.endtime-display {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0.9;
+  transition: opacity 0.3s ease, transform 0.2s ease;
+  visibility: visible;
+  z-index: 99999;
+  pointer-events: auto;
+  white-space: nowrap;
+  user-select: none;
+  margin: 0;
+}
+
+.endtime-display:hover {
+  opacity: 1;
+}
+
+.endtime-display.endtime-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-2px);
+}
+
+/* YouTube inline style */
+.endtime-youtube {
+  margin-left: 6px;
+  color: rgba(255, 255, 255, 0.9);
+  vertical-align: middle;
+}
+
+/* Absolute positioned draggable style */
+.endtime-fallback {
+  position: absolute !important;
+  display: flex !important;
+  background: rgba(0, 0, 0, 0.85) !important;
+  color: #fff !important;
+  padding: 6px 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  cursor: grab;
+  top: 8px;
+  right: 8px;
+}
+
+.endtime-fallback:active {
+  cursor: grabbing;
+}
+
+.endtime-text {
+  white-space: nowrap;
+}
+
+.endtime-close {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  width: 16px;
+  height: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+  flex-shrink: 0;
+  opacity: 0.6;
+  margin-left: 4px;
+}
+
+.endtime-display:hover .endtime-close {
+  opacity: 1;
+}
+
+.endtime-close:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.endtime-close:active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+video {
+  position: relative;
+}

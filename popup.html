@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EndTime Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <div class="logo-icon">⏱️</div>
+        <h1>EndTime</h1>
+      </div>
+    </header>
+
+    <div class="content">
+      <section class="card">
+        <div class="card-header">
+          <h2>🚫 Block Domains</h2>
+        </div>
+        
+        <div class="input-group">
+          <input 
+            type="text" 
+            id="domainInput" 
+            placeholder="example.com"
+            class="input-modern"
+          >
+          <button id="addDomainBtn" class="btn btn-primary">Add</button>
+        </div>
+
+        <div id="domainList" class="domain-list"></div>
+        
+        <div id="currentDomain" class="current-domain-section">
+          <span id="currentDomainValue" class="current-domain-value"></span>
+          <button id="blockCurrentBtn" class="btn btn-outline-sm">Block</button>
+        </div>
+      </section>
+
+      <div class="settings-row">
+        <section class="card-compact">
+          <h2>🕐 Format</h2>
+          <div class="radio-group-inline">
+            <label class="radio-modern">
+              <input type="radio" name="timeFormat" value="24hr" id="format24hr">
+              <span class="radio-custom"></span>
+              <span class="radio-label-text">24h</span>
+            </label>
+            <label class="radio-modern">
+              <input type="radio" name="timeFormat" value="12hr" id="format12hr">
+              <span class="radio-custom"></span>
+              <span class="radio-label-text">12h</span>
+            </label>
+          </div>
+        </section>
+
+        <section class="card-compact">
+          <h2>👁️ Show</h2>
+          <label class="toggle-modern">
+            <input type="checkbox" id="toggleEnabled" checked>
+            <span class="toggle-slider"></span>
+          </label>
+        </section>
+      </div>
+
+      <button id="resetHiddenBtn" class="btn btn-secondary">
+        Reset closed videos
+      </button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
